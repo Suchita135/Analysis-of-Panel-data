@@ -1,6 +1,8 @@
 # School Intervention Analysis
 **Suchita Hothur** | Harris Technical Assessment
 
+## To view the main results, please navigate to Hothur_Memo.pdf
+
 Panel data from 100 schools was analysed to estimate the causal effects of three educational interventions on student test scores to provide budget policy recommendations.
 
 ---
